@@ -1,8 +1,4 @@
-(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,3181,a=>{"use strict";var b=a.i(1398),c=a.i(8678),d=a.i(1788);let e=`
-  <div class="aura" aria-hidden="true"><i></i><i></i><i></i></div>
-
-  <div class="prog" aria-hidden="true"></div>
-  <header class="hd" id="hd">
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,3181,a=>{"use strict";var b=a.i(1398),c=a.i(8678);function d(){return(0,b.jsxs)(b.Fragment,{children:[(0,b.jsxs)("div",{className:"aura","aria-hidden":"true",children:[(0,b.jsx)("i",{}),(0,b.jsx)("i",{}),(0,b.jsx)("i",{})]}),(0,b.jsx)("div",{className:"prog","aria-hidden":"true"})]})}let e=`
     <a class="hd-brand" href="#top">Junha Youn<span> / Backend</span></a>
     <nav class="hd-nav" aria-label="주요 메뉴">
       <a href="#intro">개요</a>
@@ -12,10 +8,7 @@
       <a href="#career">경력</a>
     </nav>
     <div class="hd-side"><a class="pill pill-ghost pill-sm" href="#contact"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"/><path d="m21.854 2.147-10.94 10.939"/></svg>연락하기</a></div>
-  </header>
-
-  <main>
-    <section class="hero" id="top">
+  `;function f(){return(0,b.jsx)("header",{className:"hd",id:"hd",dangerouslySetInnerHTML:{__html:e}})}let g=`
       <canvas class="hero-pts" aria-hidden="true"></canvas>
       <div class="tiles" aria-hidden="true"><div class="tile t0" style="--g:#3B5BDB"><span class="logo logo-tile logo-img is-filled" aria-hidden="true"><img src="/images/symbol/mirae-asset.png" alt=""></span></div><div class="tile t1" style="--g:#F36F21"><span class="tw">Spring</span></div><div class="tile t2" style="--g:#0EA5E9"><span class="tw">Oracle</span></div><div class="tile t3" style="--g:#7C3AED"><span class="logo logo-tile logo-img" aria-hidden="true"><img src="/images/symbol/shinhan-bank.png" alt=""></span></div><div class="tile t4" style="--g:#12B886"><span class="tw">TCP/IP</span></div><div class="tile t5" style="--g:#E11D48"><span class="tw">SFTP</span></div><div class="tile t0" style="--g:#EAB308"><span class="logo logo-tile logo-img" aria-hidden="true"><img src="/images/symbol/sk-telecom.png" alt=""></span></div><div class="tile t1" style="--g:#2563EB"><span class="tw">Milvus</span></div><div class="tile t2" style="--g:#3B5BDB"><span class="tw">Redis</span></div><div class="tile t3" style="--g:#F36F21"><span class="logo logo-tile logo-img" aria-hidden="true"><img src="/images/symbol/incheon-airport.png" alt=""></span></div><div class="tile t4" style="--g:#0EA5E9"><span class="tw">MyBatis</span></div><div class="tile t5" style="--g:#7C3AED"><span class="tw">Docker</span></div><div class="tile t0" style="--g:#12B886"><span class="logo logo-tile logo-img" aria-hidden="true"><img src="/images/symbol/eunpyeong-gu.png" alt=""></span></div><div class="tile t1" style="--g:#E11D48"><span class="tw">Spring</span></div><div class="tile t2" style="--g:#EAB308"><span class="tw">Oracle</span></div><div class="tile t3" style="--g:#2563EB"><span class="logo logo-tile logo-img" aria-hidden="true"><img src="/images/symbol/nsonesoft.svg" alt=""></span></div><div class="tile t4" style="--g:#3B5BDB"><span class="tw">TCP/IP</span></div><div class="tile t5" style="--g:#F36F21"><span class="tw">SFTP</span></div><div class="tile t0" style="--g:#0EA5E9"><span class="logo logo-tile logo-img" aria-hidden="true"><img src="/images/symbol/softworks.svg" alt=""></span></div><div class="tile t1" style="--g:#7C3AED"><span class="tw">Milvus</span></div><div class="tile t2" style="--g:#12B886"><span class="tw">Redis</span></div><div class="tile t3" style="--g:#E11D48"><span class="logo logo-tile logo-img" aria-hidden="true"><img src="/images/symbol/incheon-smartcity.png" alt=""></span></div><div class="tile t4" style="--g:#EAB308"><span class="tw">MyBatis</span></div><div class="tile t5" style="--g:#2563EB"><span class="tw">Docker</span></div></div>
       <div class="hero-in">
@@ -30,9 +23,7 @@
         <p class="hero-note"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/><rect width="20" height="14" x="2" y="6" rx="2"/></svg>미래에셋생명 차세대 대외계(FEP) 구축 참여 (2026.04 ~ 2026.12)</p>
       </div>
       <span class="hero-down" aria-hidden="true"></span>
-    </section>
-
-    <section class="intro" id="intro">
+    `;function h(){return(0,b.jsx)("section",{className:"hero",id:"top",dangerouslySetInnerHTML:{__html:g}})}let i=`
       <div class="wrap center">
         <h2 class="h-xl rv">15개 기관과 주고받는<br>금융 전문의 관문</h2>
         <figure class="frame rv">
@@ -41,43 +32,7 @@
           <figcaption>대외계(FEP) 구조 \xb7 일반화한 개념도</figcaption>
         </figure>
       </div>
-    </section>
-
-    <section class="stats" id="stats">
-      <div class="wrap">
-        <div class="center rv">
-          <h2 class="h-lg">숫자로 보는 6년</h2>
-          <p class="lead">금결원\xb7신정원\xb7NICE 등 대외기관 연계부터 일 600만 건이 오가는 서비스까지, 직접 다룬 시스템의 규모입니다.</p>
-        </div>
-        <div class="stat-list">
-        <div class="stat rv">
-          <p class="stat-num"><span class="mn-big">15</span><span class="mn-unit">곳</span></p>
-          <div><h3>연계 대외기관</h3><p>미래에셋생명 FEP \xb7 파일계 8 \xb7 DMZ HTTP계 7</p></div>
-        </div>
-        <div class="stat rv">
-          <p class="stat-num"><span class="mn-big">600<span class="mn-ko">만</span></span><span class="mn-unit">건</span></p>
-          <div><h3>머니버스 캘린더 일 호출량</h3><p>신한은행 SOL 마이데이터 자산관리</p></div>
-        </div>
-        <div class="stat rv">
-          <p class="stat-num"><span class="mn-big">8</span><span class="mn-unit">개</span></p>
-          <div><h3>마이크로서비스 설계</h3><p>은평구청 스마트맨홀 \xb7 Spring Cloud Eureka 기반</p></div>
-        </div>
-        <div class="stat rv">
-          <p class="stat-num"><span class="mn-big">6</span><span class="mn-unit">년</span></p>
-          <div><h3>금융\xb7공공 백엔드</h3><p>Java / Spring 주력 \xb7 2020년부터</p></div>
-        </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="projects" id="projects">
-      <div class="wrap">
-        <div class="center rv">
-          <h2 class="h-lg">주요 프로젝트</h2>
-          <p class="lead">금융 대외계부터 공공 관제, AI 플랫폼까지. 최근 프로젝트 순으로 정리했습니다.</p>
-        </div>
-        <div class="projs">
-        <article class="proj rv" id="mirae-fep" style="--g:#F36F21">
+    `;function j(){return(0,b.jsx)("section",{className:"intro",id:"intro",dangerouslySetInnerHTML:{__html:i}})}function k(){return(0,b.jsx)("section",{className:"stats",id:"stats",children:(0,b.jsxs)("div",{className:"wrap",children:[(0,b.jsxs)("div",{className:"center rv",children:[(0,b.jsx)("h2",{className:"h-lg",children:"숫자로 보는 6년"}),(0,b.jsx)("p",{className:"lead",children:"금결원·신정원·NICE 등 대외기관 연계부터 일 600만 건이 오가는 서비스까지, 직접 다룬 시스템의 규모입니다."})]}),(0,b.jsxs)("div",{className:"stat-list",children:[(0,b.jsxs)("div",{className:"stat rv",children:[(0,b.jsxs)("p",{className:"stat-num",children:[(0,b.jsx)("span",{className:"mn-big",children:"15"}),(0,b.jsx)("span",{className:"mn-unit",children:"곳"})]}),(0,b.jsxs)("div",{children:[(0,b.jsx)("h3",{children:"연계 대외기관"}),(0,b.jsx)("p",{children:"미래에셋생명 FEP · 파일계 8 · DMZ HTTP계 7"})]})]}),(0,b.jsxs)("div",{className:"stat rv",children:[(0,b.jsxs)("p",{className:"stat-num",children:[(0,b.jsxs)("span",{className:"mn-big",children:["600",(0,b.jsx)("span",{className:"mn-ko",children:"만"})]}),(0,b.jsx)("span",{className:"mn-unit",children:"건"})]}),(0,b.jsxs)("div",{children:[(0,b.jsx)("h3",{children:"머니버스 캘린더 일 호출량"}),(0,b.jsx)("p",{children:"신한은행 SOL 마이데이터 자산관리"})]})]}),(0,b.jsxs)("div",{className:"stat rv",children:[(0,b.jsxs)("p",{className:"stat-num",children:[(0,b.jsx)("span",{className:"mn-big",children:"8"}),(0,b.jsx)("span",{className:"mn-unit",children:"개"})]}),(0,b.jsxs)("div",{children:[(0,b.jsx)("h3",{children:"마이크로서비스 설계"}),(0,b.jsx)("p",{children:"은평구청 스마트맨홀 · Spring Cloud Eureka 기반"})]})]}),(0,b.jsxs)("div",{className:"stat rv",children:[(0,b.jsxs)("p",{className:"stat-num",children:[(0,b.jsx)("span",{className:"mn-big",children:"6"}),(0,b.jsx)("span",{className:"mn-unit",children:"년"})]}),(0,b.jsxs)("div",{children:[(0,b.jsx)("h3",{children:"금융·공공 백엔드"}),(0,b.jsx)("p",{children:"Java / Spring 주력 · 2020년부터"})]})]})]})]})})}let l=`
           <header class="proj-head">
             <div class="proj-title">
               <p class="proj-kick"><span class="proj-no">01</span><span class="kk"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 18v-7"/><path d="M11.12 2.198a2 2 0 0 1 1.76.006l7.866 3.847c.476.233.31.949-.22.949H3.474c-.53 0-.695-.716-.22-.949z"/><path d="M14 18v-7"/><path d="M18 18v-7"/><path d="M3 22h18"/><path d="M6 18v-7"/></svg>금융 \xb7 대외계</span><span class="live">완료</span></p>
@@ -92,8 +47,7 @@
             <div><h4>수행 업무</h4><ul class="proj-tasks"><li>금융결제원\xb7한국신용정보원\xb7NICE평가정보 등 <strong>15개 대외기관</strong> 연계 인터페이스 개발</li><li>CMS 고정길이 전문 파싱 및 송수신 처리 개발</li><li>TCP/IP\xb7SFTP\xb7TLS 레벨 인터페이스 장애 분석 및 대응</li><li>검증계 인터페이스 장애 분석 (<strong>일 20건 규모</strong>)</li></ul></div>
             <div><h4>기술 환경</h4><ul class="proj-stack"><li><span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5V19A9 3 0 0 0 21 19V5"/><path d="M3 12A9 3 0 0 0 21 12"/></svg>DB</span><b>Oracle</b></li><li><span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="8" x="2" y="2" rx="2" ry="2"/><rect width="20" height="8" x="2" y="14" rx="2" ry="2"/><path d="M6 6h.01"/><path d="M6 18h.01"/></svg>WAS \xb7 미들웨어</span><b>iGATE</b></li><li><span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 18 6-6-6-6"/><path d="m8 6-6 6 6 6"/></svg>언어</span><b>Java \xb7 SQL</b></li><li><span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></svg>프레임워크</span><b>Hibernate</b></li><li><span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="6" x2="6" y1="3" y2="15"/><circle cx="18" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M18 9a9 9 0 0 1-9 9"/></svg>형상\xb7빌드\xb7인프라</span><b>RHEL \xb7 Ant \xb7 Jenkins</b></li></ul></div>
           </div>
-        </article>
-        <article class="proj rv" id="icn-patrol" style="--g:#0EA5E9">
+        `;function m(){return(0,b.jsx)("article",{className:"proj rv",id:"mirae-fep",style:{"--g":"#F36F21"},dangerouslySetInnerHTML:{__html:l}})}let n=`
           <header class="proj-head">
             <div class="proj-title">
               <p class="proj-kick"><span class="proj-no">02</span><span class="kk"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><path d="M12 18h.01"/></svg>공공 \xb7 모바일</span></p>
@@ -109,8 +63,7 @@
             <div><h4>수행 업무</h4><ul class="proj-tasks"><li>Maven 기반 Java 웹 애플리케이션 의존성 및 빌드 환경 관리</li><li>MyBatis 기반 데이터 조회 및 SQL 개발</li><li>모바일 단말기 정보 연동을 위한 서버 간 인터페이스 구축</li><li>사용자 세션 검증 및 API 요청 처리 로직 구현</li><li>Docker 기반 Nginx 서버 구축 및 SSL 인증서 설정</li></ul></div>
             <div><h4>기술 환경</h4><ul class="proj-stack"><li><span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5V19A9 3 0 0 0 21 19V5"/><path d="M3 12A9 3 0 0 0 21 12"/></svg>DB</span><b>PostgreSQL</b></li><li><span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="8" x="2" y="2" rx="2" ry="2"/><rect width="20" height="8" x="2" y="14" rx="2" ry="2"/><path d="M6 6h.01"/><path d="M6 18h.01"/></svg>WAS \xb7 미들웨어</span><b>Nginx</b></li><li><span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 18 6-6-6-6"/><path d="m8 6-6 6 6 6"/></svg>언어</span><b>Java \xb7 JSP \xb7 JavaScript \xb7 SQL</b></li><li><span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></svg>프레임워크</span><b>MyBatis \xb7 JSTL</b></li><li><span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="6" x2="6" y1="3" y2="15"/><circle cx="18" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M18 9a9 9 0 0 1-9 9"/></svg>형상\xb7빌드\xb7인프라</span><b>Maven \xb7 Docker</b></li></ul></div>
           </div>
-        </article>
-        <article class="proj rv" id="smart-manhole" style="--g:#12B886">
+        `;function o(){return(0,b.jsx)("article",{className:"proj rv",id:"icn-patrol",style:{"--g":"#0EA5E9"},dangerouslySetInnerHTML:{__html:n}})}let p=`
           <header class="proj-head">
             <div class="proj-title">
               <p class="proj-kick"><span class="proj-no">03</span><span class="kk"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>공공 \xb7 IoT\xb7GIS</span></p>
@@ -126,8 +79,7 @@
             <div><h4>수행 업무</h4><ul class="proj-tasks"><li>Spring Cloud Eureka 기반 마이크로서비스 아키텍처 설계</li><li>Spring Data JPA 기반 데이터 처리 및 서비스 개발</li><li>OpenFeign을 활용한 IoT Mobius 서버 연계 인터페이스 구축</li><li>Node.js 기반 GIS 타일 서버 구축 및 운영</li><li>React/Vite 및 Axios 기반 클라이언트 API 연동 환경 구성</li></ul></div>
             <div><h4>기술 환경</h4><ul class="proj-stack"><li><span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5V19A9 3 0 0 0 21 19V5"/><path d="M3 12A9 3 0 0 0 21 12"/></svg>DB</span><b>PostgreSQL</b></li><li><span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="8" x="2" y="2" rx="2" ry="2"/><rect width="20" height="8" x="2" y="14" rx="2" ry="2"/><path d="M6 6h.01"/><path d="M6 18h.01"/></svg>WAS \xb7 미들웨어</span><b>Node.js</b></li><li><span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 18 6-6-6-6"/><path d="m8 6-6 6 6 6"/></svg>언어</span><b>Java \xb7 JavaScript \xb7 SQL</b></li><li><span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></svg>프레임워크</span><b>Spring Cloud (Eureka) \xb7 Netflix OSS \xb7 Spring Data JPA \xb7 React (Vite) \xb7 OpenLayers</b></li><li><span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="6" x2="6" y1="3" y2="15"/><circle cx="18" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M18 9a9 9 0 0 1-9 9"/></svg>형상\xb7빌드\xb7인프라</span><b>Gradle \xb7 Docker</b></li></ul></div>
           </div>
-        </article>
-        <article class="proj rv" id="skt-aicm" style="--g:#E11D48">
+        `;function q(){return(0,b.jsx)("article",{className:"proj rv",id:"smart-manhole",style:{"--g":"#12B886"},dangerouslySetInnerHTML:{__html:p}})}let r=`
           <header class="proj-head">
             <div class="proj-title">
               <p class="proj-kick"><span class="proj-no">04</span><span class="kk"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="16" height="16" x="4" y="4" rx="2"/><rect width="6" height="6" x="9" y="9" rx="1"/><path d="M15 2v2"/><path d="M15 20v2"/><path d="M2 15h2"/><path d="M2 9h2"/><path d="M20 15h2"/><path d="M20 9h2"/><path d="M9 2v2"/><path d="M9 20v2"/></svg>통신 \xb7 AI 플랫폼</span></p>
@@ -143,8 +95,7 @@
             <div><h4>수행 업무</h4><ul class="proj-tasks"><li>SKT 신규 AI 서비스 도입을 위한 AI 플랫폼 개발 환경 구성 및 서비스 연계</li><li>기존 Kubernetes 클러스터 환경에서 YAML Manifest 기반 컨테이너 배포 구성</li><li>Deployment, Service 등 Kubernetes 리소스 설정 및 Milvus, Attu, MinIO 서비스 배포</li><li>Python 기반 PyMilvus 및 TensorFlow 연계를 통한 벡터 데이터 처리 기능 개발</li></ul></div>
             <div><h4>기술 환경</h4><ul class="proj-stack"><li><span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5V19A9 3 0 0 0 21 19V5"/><path d="M3 12A9 3 0 0 0 21 12"/></svg>DB</span><b>PostgreSQL \xb7 Milvus \xb7 MinIO</b></li><li><span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 18 6-6-6-6"/><path d="m8 6-6 6 6 6"/></svg>언어</span><b>Java \xb7 Python \xb7 JavaScript \xb7 SQL</b></li><li><span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></svg>프레임워크</span><b>Spring Data JPA \xb7 Vue.js \xb7 TensorFlow \xb7 pymilvus</b></li><li><span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="6" x2="6" y1="3" y2="15"/><circle cx="18" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M18 9a9 9 0 0 1-9 9"/></svg>형상\xb7빌드\xb7인프라</span><b>Gradle \xb7 Kubernetes \xb7 Attu</b></li></ul></div>
           </div>
-        </article>
-        <article class="proj rv" id="shinhan-mydata" style="--g:#3B5BDB">
+        `;function s(){return(0,b.jsx)("article",{className:"proj rv",id:"skt-aicm",style:{"--g":"#E11D48"},dangerouslySetInnerHTML:{__html:r}})}let t=`
           <header class="proj-head">
             <div class="proj-title">
               <p class="proj-kick"><span class="proj-no">05</span><span class="kk"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"/><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"/></svg>금융 \xb7 마이데이터</span></p>
@@ -160,12 +111,7 @@
             <div><h4>수행 업무</h4><ul class="proj-tasks"><li>신한은행 마이데이터 기반 자산관리 서비스(머니버스) 백엔드 개발 및 유지보수</li><li>머니버스 캘린더 서비스의 응답 지연 원인 분석 및 Oracle SQL 힌트 적용을 통한 조회 성능 개선</li><li>BXM 인터페이스 호출 및 XML 응답 데이터의 Map/VO 변환을 통한 마이데이터 조회\xb7화면 연계 기능 개발</li><li>내차리포트, 헬스케어, 주식정보 등 외부 서비스 인터페이스 연동 및 데이터 처리</li><li>머니버스 선물\xb7쿠폰 등 대고객 이벤트 서비스 유지보수 및 운영 대응</li></ul></div>
             <div><h4>기술 환경</h4><ul class="proj-stack"><li><span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5V19A9 3 0 0 0 21 19V5"/><path d="M3 12A9 3 0 0 0 21 12"/></svg>DB</span><b>Oracle \xb7 Tibero</b></li><li><span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 18 6-6-6-6"/><path d="m8 6-6 6 6 6"/></svg>언어</span><b>Java \xb7 JSP \xb7 JavaScript \xb7 SQL</b></li></ul></div>
           </div>
-        </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="skills" id="skills">
+        `;function u(){return(0,b.jsx)("article",{className:"proj rv",id:"shinhan-mydata",style:{"--g":"#3B5BDB"},dangerouslySetInnerHTML:{__html:t}})}function v(){return(0,b.jsx)("section",{className:"projects",id:"projects",children:(0,b.jsxs)("div",{className:"wrap",children:[(0,b.jsxs)("div",{className:"center rv",children:[(0,b.jsx)("h2",{className:"h-lg",children:"주요 프로젝트"}),(0,b.jsx)("p",{className:"lead",children:"금융 대외계부터 공공 관제, AI 플랫폼까지. 최근 프로젝트 순으로 정리했습니다."})]}),(0,b.jsxs)("div",{className:"projs",children:[(0,b.jsx)(m,{}),(0,b.jsx)(o,{}),(0,b.jsx)(q,{}),(0,b.jsx)(s,{}),(0,b.jsx)(u,{})]})]})})}let w=`
       <div class="wrap">
         <div class="center rv">
           <h2 class="h-lg">기술</h2>
@@ -192,9 +138,7 @@
         </div>
         </div>
       </div>
-    </section>
-
-    <section class="career" id="career">
+    `;function x(){return(0,b.jsx)("section",{className:"skills",id:"skills",dangerouslySetInnerHTML:{__html:w}})}let y=`
       <div class="wrap">
         <div class="split rv">
           <h2 class="h-xl">전체 경력</h2>
@@ -248,9 +192,7 @@
           <div class="meta-box"><h3><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg>교육과정</h3><ul><li><span>2021.01 ~ 2021.06</span><b>빅데이터 융합 응용SW개발자 양성과정</b><em>중앙정보기술인재개발원</em></li><li><span>2019.06 ~ 2019.12</span><b>C#.NET 플랫폼 소프트웨어 엔지니어 양성과정</b><em>한국정보과학진흥협회</em></li></ul></div>
         </div>
       </div>
-    </section>
-
-    <section class="contact" id="contact">
+    `;function z(){return(0,b.jsx)("section",{className:"career",id:"career",dangerouslySetInnerHTML:{__html:y}})}let A=`
       <div class="wrap rv">
         <canvas class="code-bg" aria-hidden="true"></canvas>
 
@@ -265,13 +207,7 @@
         </div>
       
       </div>
-    </section>
-  </main>
-
-  <div class="toast" id="toast" role="status" aria-live="polite"></div>
-
-  
-`,f=`
+    `;function B(){return(0,b.jsx)("section",{className:"contact",id:"contact",dangerouslySetInnerHTML:{__html:A}})}var C=a.i(1788);let D=`
     const hd = document.getElementById('hd');
     const onScroll = () => hd.classList.toggle('is-scrolled', window.scrollY > 40);
     window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
@@ -550,4 +486,4 @@
       new IntersectionObserver(es => es.forEach(e => vis = e.isIntersecting)).observe(box);
       if (!reduce) requestAnimationFrame(draw);
     })();
-  `;a.s(["default",0,function(){let a=(0,d.useRef)(!1);return(0,d.useEffect)(()=>{if(document.documentElement.classList.add("js"),a.current)return;a.current=!0;let b=document.createElement("script");return b.textContent=f,document.body.appendChild(b),()=>{b.remove()}},[]),(0,b.jsxs)(b.Fragment,{children:[(0,b.jsxs)(c.default,{children:[(0,b.jsx)("title",{children:"윤준하 | 백엔드 개발자 포트폴리오"}),(0,b.jsx)("meta",{name:"description",content:"금융 및 공공 시스템 백엔드 개발자 윤준하의 포트폴리오"}),(0,b.jsx)("meta",{name:"theme-color",content:"#000000"}),(0,b.jsx)("link",{rel:"stylesheet",href:"https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"}),(0,b.jsx)("link",{rel:"preconnect",href:"https://fonts.googleapis.com"}),(0,b.jsx)("link",{rel:"preconnect",href:"https://fonts.gstatic.com",crossOrigin:"anonymous"}),(0,b.jsx)("link",{rel:"stylesheet",href:"https://fonts.googleapis.com/css2?family=Outfit:wght@400;500&display=swap"})]}),(0,b.jsx)("div",{id:"legacy-site-root",style:{display:"contents"},dangerouslySetInnerHTML:{__html:e}})]})}],3181)},9675,(a,b,c)=>{(window.__NEXT_P=window.__NEXT_P||[]).push(["/",()=>a.r(3181)]),b.hot&&b.hot.dispose(function(){window.__NEXT_P.push(["/"])})}]);
+  `;a.s(["default",0,function(){let a;return a=(0,C.useRef)(!1),(0,C.useEffect)(()=>{if(document.documentElement.classList.add("js"),a.current)return;a.current=!0;let b=document.createElement("script");return b.textContent=D,document.body.appendChild(b),()=>b.remove()},[]),(0,b.jsxs)(b.Fragment,{children:[(0,b.jsxs)(c.default,{children:[(0,b.jsx)("title",{children:"윤준하 | 백엔드 개발자 포트폴리오"}),(0,b.jsx)("meta",{name:"description",content:"금융 및 공공 시스템 백엔드 개발자 윤준하의 포트폴리오"}),(0,b.jsx)("meta",{name:"theme-color",content:"#000000"}),(0,b.jsx)("link",{rel:"stylesheet",href:"https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"}),(0,b.jsx)("link",{rel:"preconnect",href:"https://fonts.googleapis.com"}),(0,b.jsx)("link",{rel:"preconnect",href:"https://fonts.gstatic.com",crossOrigin:"anonymous"}),(0,b.jsx)("link",{rel:"stylesheet",href:"https://fonts.googleapis.com/css2?family=Outfit:wght@400;500&display=swap"})]}),(0,b.jsx)(d,{}),(0,b.jsx)(f,{}),(0,b.jsxs)("main",{children:[(0,b.jsx)(h,{}),(0,b.jsx)(j,{}),(0,b.jsx)(k,{}),(0,b.jsx)(v,{}),(0,b.jsx)(x,{}),(0,b.jsx)(z,{}),(0,b.jsx)(B,{})]}),(0,b.jsx)("div",{className:"toast",id:"toast",role:"status","aria-live":"polite"})]})}],3181)},9675,(a,b,c)=>{(window.__NEXT_P=window.__NEXT_P||[]).push(["/",()=>a.r(3181)]),b.hot&&b.hot.dispose(function(){window.__NEXT_P.push(["/"])})}]);
